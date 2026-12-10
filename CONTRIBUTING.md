@@ -50,13 +50,17 @@ must pass. The commands are in each README under "Self-check" (TechEngine:
 
 Fill in the pull request template. Keep one topic per pull request.
 
+Maintainer pull requests are opened by hand from the TechEngineBot account,
+with the sidebar (assignees, labels, milestone, projects) filled in by hand.
+Commits, pushes and merges stay on the maintainer's own account.
+
 ## Checks
 
 - Every pull request runs the repository's checks with a read-only token.
 - For an important pull request a maintainer adds the `final-check` label. A
   full check then runs and the TechEngineBot account posts one comment with the
   verdict. You do not need to ask for it.
-- Nothing runs on a schedule, and no workflow opens pull requests.
+- Nothing runs on a schedule, and no workflow opens or approves pull requests.
 
 ## Licence
 

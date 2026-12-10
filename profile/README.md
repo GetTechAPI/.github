@@ -2,7 +2,11 @@
 
 GTA Foundation — short for **G**et **T**ech **API** — maintains open data for every device.
 
-We keep hardware specifications free, structured, and versioned — brands, SoCs, CPUs, GPUs, smartphones, tablets, watches, PDAs, laptops and monitors, plus a device catalog, software and websites. Every record is plain JSON, gated by automated validation, and served as a static REST API that anyone can query without a key.
+We keep device specifications free, structured, and versioned. Every record is plain JSON, gated by automated validation, and served as a static REST API that anyone can query without a key.
+
+After the 2026-12-11 release the dataset holds **227,156 records**, of which **105,099 (46.3%)** are verified. They are split into fifteen collections: `cpu`, `gpu`, `soc`, `socket`, `chipset`, `smartphone`, `tablet`, `laptop`, `watch`, `pda`, `monitor`, `brand`, `software`, `website` and `device_catalog`.
+
+The dataset is in maintenance: it changes when a new product appears or an error is reported.
 
 ## Repositories
 
