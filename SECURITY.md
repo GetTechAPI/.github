@@ -10,7 +10,7 @@ Report it privately, not in a public issue or pull request:
 2. Go to **Security** → **Report a vulnerability**.
 3. Describe what you found, how to reproduce it and what it affects.
 
-Private vulnerability reporting is enabled in all six repositories. If you are
+Private vulnerability reporting is enabled in all seven repositories. If you are
 not sure which repository is affected, report it in
 [TechAPI](https://github.com/GetTechAPI/TechAPI/security/advisories/new).
 

@@ -13,6 +13,7 @@ README has its own layout and commands; read it before you start.
 | An engineering-sample CPU record | [cpu-engineering-samples](https://github.com/GetTechAPI/cpu-engineering-samples) |
 | The repository health check or the satellite scaffolder | [TechMachine](https://github.com/GetTechAPI/TechMachine) |
 | The organisation profile or these shared files | [.github](https://github.com/GetTechAPI/.github) |
+| The organisation homepage at gettechapi.github.io | [GetTechAPI.github.io](https://github.com/GetTechAPI/GetTechAPI.github.io) |
 
 Not sure a record is wrong? Open an issue first with
 [TechAPI's issue forms](https://github.com/GetTechAPI/TechAPI/issues/new/choose).
@@ -24,7 +25,8 @@ Not sure a record is wrong? Open an issue first with
   the pull request against `develop`.
 - `main` in those repositories is the released state. It moves only through a
   release pull request from `develop`.
-- TechEngine and `.github` work on `main`: branch from it and target it.
+- TechEngine, `.github` and GetTechAPI.github.io work on `main`: branch from it
+  and target it.
 - Name work branches `feat/*`, `data/*`, `fix/*`, `chore/*`, `docs/*` or `ci/*`.
 
 ## Titles and commits
