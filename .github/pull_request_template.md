@@ -10,7 +10,7 @@
 
 ## Checklist
 
-- [ ] The PR targets the right branch: `develop` where it is the default, `main` in TechEngine and `.github`
+- [ ] The PR targets the right branch: `develop` where it is the default, `main` in TechEngine, `.github` and GetTechAPI.github.io
 - [ ] The repository's validator and tests pass locally
 - [ ] Data changes cite at least one canonical reference in `source_urls`
 - [ ] Sidebar filled in by hand (nothing fills it automatically): assignees, labels, milestone, projects

@@ -11,7 +11,7 @@
 
   Free, structured and versioned device specifications, served as a static REST API that anyone can query without a key.
 
-  [API](https://gettechapi.github.io/TechAPI/) · [Dataset](https://github.com/GetTechAPI/TechAPI) · [Contributing](https://github.com/GetTechAPI/.github/blob/main/CONTRIBUTING.md)
+  [Website](https://gettechapi.github.io) · [API](https://gettechapi.github.io/TechAPI/) · [Dataset](https://github.com/GetTechAPI/TechAPI) · [Contributing](https://github.com/GetTechAPI/.github/blob/main/CONTRIBUTING.md)
 </div>
 
 ---
@@ -32,6 +32,7 @@ They are split into fifteen collections: `cpu`, `gpu`, `soc`, `socket`, `chipset
 | **[game-catalog](https://github.com/GetTechAPI/game-catalog)** | Satellite data: video game records, split out of TechAPI | `develop` |
 | **[cpu&#8209;engineering&#8209;samples](https://github.com/GetTechAPI/cpu-engineering-samples)** | Satellite data: engineering-sample CPUs, kept apart from retail CPUs | `develop` |
 | **[.github](https://github.com/GetTechAPI/.github)** | This profile and the community files every repository shares | `main` |
+| **[GetTechAPI.github.io](https://github.com/GetTechAPI/GetTechAPI.github.io)** | The organisation homepage at [gettechapi.github.io](https://gettechapi.github.io) | `main` |
 
 ```text
 TechAPI      --pins-->          TechEngine (git submodule: validates the data, builds the API)
