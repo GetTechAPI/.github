@@ -1,0 +1,58 @@
+# The organisation's one label set. Every repository uses these names, colours
+# and descriptions. This file is the reference only: labels are created and
+# edited by hand in each repository's settings.
+#
+# Colours are hex without "#". The first nine are GitHub's defaults.
+
+- name: bug
+  color: d73a4a
+  description: Something isn't working
+- name: documentation
+  color: 0075ca
+  description: Improvements or additions to documentation
+- name: duplicate
+  color: cfd3d7
+  description: This issue or pull request already exists
+- name: enhancement
+  color: a2eeef
+  description: New feature or request
+- name: good first issue
+  color: 7057ff
+  description: Good for newcomers
+- name: help wanted
+  color: "008672"
+  description: Extra attention is needed
+- name: invalid
+  color: e4e669
+  description: This doesn't seem right
+- name: question
+  color: d876e3
+  description: Further information is requested
+- name: wontfix
+  color: ffffff
+  description: This will not be worked on
+
+- name: data
+  color: fbca04
+  description: Dataset changes
+- name: app
+  color: 5319e7
+  description: Validator or application code changes
+- name: site
+  color: 0e8a16
+  description: Homepage and public site changes
+- name: ci
+  color: 1d76db
+  description: CI and workflow changes
+- name: tracking
+  color: 5319e7
+  description: Long-running tracker issue (stays open)
+- name: final-check
+  color: 0e8a16
+  description: "Maintainer: ask TechEngineBot for a final validation comment"
+- name: data-correction
+  color: d93f0b
+  description: A value in an existing record is wrong
+- name: data-addition
+  color: c2e0c6
+  description: A record is missing from the dataset

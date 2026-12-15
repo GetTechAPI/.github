@@ -1,0 +1,57 @@
+name: Data addition
+description: A product, piece of software or website is missing
+title: "[Addition] "
+labels: ["data", "data-addition"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Search the API first: the record may exist under a different slug.
+        Unknown values are left empty, so a name and one source are enough to start.
+  - type: dropdown
+    id: collection
+    attributes:
+      label: Collection
+      options:
+        - brands
+        - socs
+        - cpus
+        - gpus
+        - sockets
+        - chipsets
+        - smartphones
+        - tablets
+        - laptops
+        - watches
+        - pdas
+        - monitors
+        - device-catalog
+        - software
+        - websites
+        - standards
+        - games (game-catalog)
+        - engineering-sample CPUs (cpu-engineering-samples)
+    validations:
+      required: true
+  - type: input
+    id: name
+    attributes:
+      label: Name
+      description: The name the maker uses.
+      placeholder: Galaxy S25 FE
+    validations:
+      required: true
+  - type: textarea
+    id: sources
+    attributes:
+      label: Source URLs
+      description: At least one. A Wikipedia or Wikidata page, or the maker's product page or datasheet.
+    validations:
+      required: true
+  - type: textarea
+    id: values
+    attributes:
+      label: Known values
+      description: Optional. Any fields you already know, with the source each one comes from.
+    validations:
+      required: false

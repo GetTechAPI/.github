@@ -1,7 +1,13 @@
 name: Bug report
-description: Report something that does not work as documented
+description: Something does not work as documented (API, site, validator or tooling)
+title: "[Bug] "
 labels: ["bug"]
 body:
+  - type: markdown
+    attributes:
+      value: |
+        A wrong value in a record is a data correction, not a bug. A security problem
+        goes through private vulnerability reporting (see SECURITY.md), not an issue.
   - type: textarea
     id: what-happened
     attributes:
@@ -14,18 +20,19 @@ body:
     attributes:
       label: Steps to reproduce
       description: Include the exact URL or command where possible.
+      placeholder: curl -i https://gettechapi.github.io/TechAPI/v1/...
     validations:
       required: true
   - type: textarea
     id: expected
     attributes:
-      label: Expected behavior
+      label: Expected behaviour
     validations:
       required: true
   - type: input
     id: version
     attributes:
-      label: Branch or commit
-      description: The branch or commit you saw this on, if you know it.
+      label: Release, branch or commit
+      description: Where you saw this, if you know it (for example data-2026.12.11 or a commit hash).
     validations:
       required: false

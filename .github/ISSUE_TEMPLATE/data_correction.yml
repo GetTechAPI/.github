@@ -1,0 +1,68 @@
+name: Data correction
+description: A value in an existing record is wrong
+title: "[Correction] "
+labels: ["data", "data-correction"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        One issue per record. A correction is accepted when a source backs it:
+        Wikipedia, Wikidata or the maker's own page or datasheet.
+  - type: dropdown
+    id: collection
+    attributes:
+      label: Collection
+      description: Slugs are unique only within a collection.
+      options:
+        - brands
+        - socs
+        - cpus
+        - gpus
+        - sockets
+        - chipsets
+        - smartphones
+        - tablets
+        - laptops
+        - watches
+        - pdas
+        - monitors
+        - device-catalog
+        - software
+        - websites
+        - standards
+        - games (game-catalog)
+        - engineering-sample CPUs (cpu-engineering-samples)
+    validations:
+      required: true
+  - type: input
+    id: record
+    attributes:
+      label: Record
+      description: The record's API URL or its slug.
+      placeholder: https://gettechapi.github.io/TechAPI/v1/cpus/core-i9-14900k/index.json
+    validations:
+      required: true
+  - type: textarea
+    id: change
+    attributes:
+      label: Field, current value and correct value
+      description: One line per field.
+      placeholder: |
+        boost_clock_ghz: 6.2 -> 6.0
+    validations:
+      required: true
+  - type: input
+    id: source
+    attributes:
+      label: Source URL
+      description: Where the correct value can be read.
+      placeholder: https://en.wikipedia.org/wiki/...
+    validations:
+      required: true
+  - type: textarea
+    id: notes
+    attributes:
+      label: Anything else
+      description: Other records with the same mistake, or a second source.
+    validations:
+      required: false

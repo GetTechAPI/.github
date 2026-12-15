@@ -1,5 +1,6 @@
 name: Feature request
 description: Propose a new feature or a change to how this repository works
+title: "[Feature] "
 labels: ["enhancement"]
 body:
   - type: textarea
