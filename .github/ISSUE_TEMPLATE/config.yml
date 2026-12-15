@@ -1,5 +1,11 @@
-blank_issues_enabled: true
+blank_issues_enabled: false
 contact_links:
-  - name: Data correction or missing record
-    url: https://github.com/GetTechAPI/TechAPI/issues/new/choose
-    about: Wrong or missing hardware, software or website data is handled with TechAPI's issue forms.
+  - name: Questions
+    url: https://github.com/GetTechAPI/TechAPI/discussions
+    about: Ask how to use the data or the API in TechAPI's Discussions.
+  - name: API documentation
+    url: https://gettechapi.github.io/TechAPI/
+    about: Endpoints, collections and examples.
+  - name: Security vulnerability
+    url: https://github.com/GetTechAPI/.github/blob/main/SECURITY.md
+    about: Report it privately through the repository's Security tab, not in an issue.

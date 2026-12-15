@@ -17,6 +17,8 @@ README has its own layout and commands; read it before you start.
 
 Not sure a record is wrong? Open an issue first with
 [TechAPI's issue forms](https://github.com/GetTechAPI/TechAPI/issues/new/choose).
+Questions go to [TechAPI's Discussions](https://github.com/GetTechAPI/TechAPI/discussions);
+[SUPPORT.md](SUPPORT.md) says where everything else goes.
 
 ## Branches
 
@@ -56,6 +58,40 @@ Maintainer pull requests are opened by hand from the TechEngineBot account,
 with the sidebar (assignees, labels, milestone, projects) filled in by hand.
 Commits, pushes and merges stay on the maintainer's own account.
 
+## Worked example: fixing one wrong spec
+
+Say the API reports the Core i9-14900K's boost clock as 6.2 GHz, and Intel's
+page says 6.0 GHz.
+
+1. Find the file. The record's `slug` is `core-i9-14900k`; in TechAPI it is
+   `data/cpu/intel/2023/consumer/core-i9-14900k.json`
+   (`git ls-files | grep core-i9-14900k.json` finds it).
+2. Branch from `develop`: `git switch -c data/fix-core-i9-14900k-boost develop`.
+3. Change the one value, `"boost_clock_ghz": 6.0`, and add the page you read
+   it on to `source_urls` if it is not there yet.
+4. Run the validator: `python -m app.validate`.
+5. Commit with a Conventional Commits title, for example
+   `fix(data/cpu): correct the Core i9-14900K boost clock`, push, and open the
+   pull request against `develop`. Say where the new value comes from.
+
+If you would rather not edit the file yourself, open a
+[data correction](https://github.com/GetTechAPI/TechAPI/issues/new?template=data_correction.yml)
+with the same information and the maintainer will make the change.
+
+## Releases and versioning
+
+- Data repositories are released from `main` with a tag named
+  `data-YYYY.MM.DD`. TechEngine and TechMachine use semantic version tags
+  (`vX.Y.Z`).
+- Every tag has a GitHub release written by hand. Its notes have the sections
+  Additions, Removals, Corrections and Statistics (empty ones are left out),
+  one line per change with its pull request number. Removals list every slug
+  that stops existing.
+- The `v1` URL shape does not change. A slug is never reused for a different
+  thing. Fields can be added at any time; removing a field or changing what it
+  means waits for a new major version (`v2`).
+- Each repository's `VERSIONING.md` states exactly what it promises.
+
 ## Checks
 
 - Every pull request runs the repository's checks with a read-only token.
@@ -63,6 +99,14 @@ Commits, pushes and merges stay on the maintainer's own account.
   full check then runs and the TechEngineBot account posts one comment with the
   verdict. You do not need to ask for it.
 - Nothing runs on a schedule, and no workflow opens or approves pull requests.
+
+## Shared files
+
+The issue forms, the label set ([labels.yml](labels.yml)) and the community
+files ([CODE_OF_CONDUCT](CODE_OF_CONDUCT.md), [SECURITY](SECURITY.md),
+[SUPPORT](SUPPORT.md), [GOVERNANCE](GOVERNANCE.md) and this guide) live in
+`.github` and apply to every repository. A repository keeps only its
+CODEOWNERS and, where it needs one, its own pull request template.
 
 ## Licence
 
