@@ -10,7 +10,7 @@
   **Open data for every device.**
 
   Free, structured and versioned device specifications: **227,283 records** in **16 collections**, served as a static REST API that anyone can query without a key.<br>
-  Last release: **2026-12-11**.
+  Last release: **[data-2026.12.16](https://github.com/GetTechAPI/TechAPI/releases/tag/data-2026.12.16)**.
 
   [Website](https://gettechapi.github.io) · [API](https://gettechapi.github.io/TechAPI/) · [Dataset](https://github.com/GetTechAPI/TechAPI) · [Releases](https://github.com/GetTechAPI/TechAPI/releases) · [Contributing](https://github.com/GetTechAPI/.github/blob/main/CONTRIBUTING.md)
 </div>
@@ -37,7 +37,7 @@ curl https://gettechapi.github.io/TechAPI/v1/cpus/core-i9-14900k/index.json
 }
 ```
 
-Swap `cpus` for any collection and the slug for any record. `https://gettechapi.github.io/TechAPI/v1/index.json` lists every collection and its size. Please cache what you fetch.
+Swap `cpus` for any collection and the slug for any record. To find a slug, fetch `v1/<collection>/search.json`: one compact row per record. `https://gettechapi.github.io/TechAPI/v1/index.json` lists every collection and its size. Please cache what you fetch.
 
 ### One record, one file.
 
@@ -65,7 +65,15 @@ TechMachine  --scaffolds-->     new satellite data repositories
 
 ### Releases
 
-Data releases are tagged `data-YYYY.MM.DD` and announced on [TechAPI's Releases page](https://github.com/GetTechAPI/TechAPI/releases), with what was added, removed and corrected. Watch the repository and choose **Releases only** to be told about each one. TechEngine and TechMachine use `vX.Y.Z` tags.
+Data releases are tagged `data-YYYY.MM.DD` and announced on [TechAPI's Releases page](https://github.com/GetTechAPI/TechAPI/releases), with what was added, removed and corrected. Watch the repository and choose **Releases only** to be told about each one.
+
+| Repository | Latest release |
+| --- | --- |
+| TechAPI | [data-2026.12.16](https://github.com/GetTechAPI/TechAPI/releases/tag/data-2026.12.16) (earlier: data-2026.12.15, data-2026.12.11) |
+| game-catalog | [data-2026.12.16](https://github.com/GetTechAPI/game-catalog/releases/tag/data-2026.12.16) |
+| cpu-engineering-samples | [data-2026.12.16](https://github.com/GetTechAPI/cpu-engineering-samples/releases/tag/data-2026.12.16) |
+| TechEngine | [v1.0.0](https://github.com/GetTechAPI/TechEngine/releases/tag/v1.0.0) |
+| TechMachine | [v0.1.0](https://github.com/GetTechAPI/TechMachine/releases/tag/v0.1.0) |
 
 ### Take part
 
